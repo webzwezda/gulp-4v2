@@ -29,12 +29,15 @@
 					const sidebarElement = sidebarID
 						? document.getElementById(sidebarID)
 						: undefined
+					const overlayElement = sidebarID
+						? document.getElementById('sidebarOverlay1')
+						: undefined
+					
 					if (sidebarElement) {
 						let sidebarState = sidebarElement.getAttribute('aria-hidden')
-						sidebarElement.setAttribute(
-							'aria-hidden',
-							sidebarState == 'true' ? false : true
-						)
+						let newState = sidebarState == 'true' ? false : true;
+						sidebarElement.setAttribute('aria-hidden', newState)
+						if (overlayElement) overlayElement.setAttribute('aria-hidden', newState)
 					}
 				})
 			})
