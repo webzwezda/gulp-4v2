@@ -1,178 +1,131 @@
 <aside class="rightSite__aside--wrap">
-	<!-- <a href="">
-		<img src="http://placehold.co/420x250/455a64/fff" alt="" itemprop="image" />
-		<span class="rightAsideCatName">Магазин</span>
-		<h5 class="rightAsideTitle">
-			Nintendo switch oled 8Gb Ram и еще что то для выравнивания интерлиньяжа
-		</h5>
-		<p class="rightAsideDescription">
-			Описание должно быть тоже большое что бы можно было выравнить интерлиньяж
-		</p>
-		<span class="rightAsidePrice">25.000 Руб</span>
-	</a>
-	<a href="">
-		<span class="rightAsideCatName">Услуги</span>
-		 <img src="http://placehold.co/420x250/455a64/fff" alt="" itemprop="image" /> 
-		<h5 class="rightAsideTitle">Установка 8 гб</h5>
-		<p class="rightAsideDescription">Описание</p>
-	</a>
-	<a href="">
-		<span class="rightAsideCatName">Блог</span>
-		 <img src="http://placehold.co/420x250/455a64/fff" alt="" itemprop="image" /> 
-		<h5 class="rightAsideTitle">Заказать сервер по вашей игре</h5>
-		<p class="rightAsideDescription">Описание</p>
-	</a> -->
+	<div x-data="auth">
+		<div
+			style="
+				background: #fafafa;
+				padding: 10px;
+				border-radius: 3px;
+			"
+		>
+			<template x-if="!isLoggedIn">
+				<div style="text-align: center">
+					<button
+						@click="login('google')"
+						style="
+							width: 100%;
+							background: #4285f4;
+							color: white;
+							border: none;
+							padding: 10px;
+							cursor: pointer;
+							font-size: 13px;
+							border-radius: 3px;
+							display: flex;
+							align-items: center;
+							justify-content: center;
+							gap: 8px;
+						"
+					>
+						<svg style="width: 18px; height: 18px" viewBox="0 0 24 24">
+							<path
+								fill="currentColor"
+								d="M21.35,11.1H12.18V13.83H18.69C18.36,17.64 15.19,19.27 12.19,19.27C8.36,19.27 5,16.25 5,12C5,7.9 8.2,4.73 12.2,4.73C15.29,4.73 17.1,6.7 17.1,6.7L19,4.72C19,4.72 16.56,2 12.1,2C6.42,2 2.03,6.8 2.03,12C2.03,17.05 6.16,22 12.25,22C17.6,22 21.5,18.33 21.5,12.91C21.5,11.76 21.35,11.1 21.35,11.1V11.1Z"
+							/>
+						</svg>
+						Войти через Google
+					</button>
+				</div>
+			</template>
 
-	<ul class="rightSite__notePost">
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#"
-				>Сыыль jxtym lkbyyfz я сказал прям очень длитнная на две строки</a
-			>
-		</li>
-		<li>
-			<p>Или просто такую которая <a href="#">ссылка в списке</a> отличается</p>
-			<a href="#">Да и ссыль маленькую</a>
-		</li>
-		<li>
-			<p>Заметка с вложенным списком</p>
-			<ul>
-				<li>pабра кодабра</li>
-				<li><p>с вложенным P</p></li>
-				<li>
-					<p><a href="#">А тут еще и ссылка</a> хуилка</p>
-				</li>
-			</ul>
-		</li>
-		<li>
-			<p>Можно делать и маленькую заметку</p>
-		</li>
-		<li class="notePost">
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#">Сыыль</a>
-		</li>
-		<li>
-			<p>Глупости написанные</p>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#"
-				>Сыыль jxtym lkbyyfz я сказал прям очень длитнная на две строки</a
-			>
-		</li>
-		<li>
-			<p>Или просто такую которая отличается</p>
-			<a href="#">Да и ссыль маленькую</a>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Можно делать и маленькую заметку</p>
-		</li>
-		<li class="notePost">
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#">Сыыль</a>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#"
-				>Сыыль jxtym lkbyyfz я сказал прям очень длитнная на две строки</a
-			>
-		</li>
-		<li>
-			<p>Или просто такую которая отличается</p>
-			<a href="#">Да и ссыль маленькую</a>
-			<a href="#">Да и ссыль маленькую</a>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Можно делать и маленькую заметку</p>
-		</li>
-		<li>
-			<p>Можно делать и маленькую заметку</p>
-		</li>
-		<li class="notePost">
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#">Сыыль</a>
-			<a href="#">Сыыль</a>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#"
-				>Сыыль jxtym lkbyyfz я сказал прям очень длитнная на две строки</a
-			>
-		</li>
-		<li>
-			<p>Или просто такую которая отличается</p>
-			<a href="#">Да и ссыль маленькую</a>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Можно делать и маленькую заметку</p>
-		</li>
-		<li class="notePost">
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#">Сыыль</a>
-		</li>
-		<li>
-			<p>Глупости написанные</p>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#"
-				>Сыыль jxtym lkbyyfz я сказал прям очень длитнная на две строки</a
-			>
-		</li>
-		<li>
-			<p>Или просто такую которая отличается</p>
-			<a href="#">Да и ссыль маленькую</a>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Можно делать и маленькую заметку</p>
-		</li>
-		<li class="notePost">
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#">Сыыль</a>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#"
-				>Сыыль jxtym lkbyyfz я сказал прям очень длитнная на две строки</a
-			>
-		</li>
-		<li>
-			<p>Или просто такую которая отличается</p>
-			<a href="#">Да и ссыль маленькую</a>
-		</li>
-		<li>
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-		</li>
-		<li>
-			<p>Можно делать и маленькую заметку</p>
-		</li>
-		<li class="notePost">
-			<p>Большая заметка для проверки ширины и укладки в два столбца</p>
-			<a href="#">Сыыль</a>
-		</li>
-	</ul>
+			<template x-if="isLoggedIn">
+				<div>
+					<div
+						style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px"
+					>
+						<template x-if="user.user_metadata.avatar_url">
+							<img
+								:src="user.user_metadata.avatar_url"
+								style="
+									width: 45px;
+									height: 45px;
+									border-radius: 50%;
+									border: 2px solid #285473;
+									object-fit: cover;
+								"
+							/>
+						</template>
+						<template x-if="!user.user_metadata.avatar_url">
+							<div
+								style="
+									width: 45px;
+									height: 45px;
+									border-radius: 50%;
+									background: #285473;
+									color: white;
+									display: flex;
+									align-items: center;
+									justify-content: center;
+									font-weight: bold;
+								"
+							>
+								<span x-text="(user.email || 'U')[0].toUpperCase()"></span>
+							</div>
+						</template>
+
+						<div style="overflow: hidden">
+							<div
+								style="
+									font-weight: bold;
+									color: #285473;
+									white-space: nowrap;
+									text-overflow: ellipsis;
+									overflow: hidden;
+								"
+								x-text="user.user_metadata.full_name || user.user_metadata.name || 'Трейдер'"
+							></div>
+							<div
+								style="
+									font-size: 12px;
+									color: #888;
+									white-space: nowrap;
+									text-overflow: ellipsis;
+									overflow: hidden;
+								"
+								x-text="user.email"
+							></div>
+						</div>
+					</div>
+
+					<button
+						@click="logout()"
+						style="
+							width: 100%;
+							background: #f5f5f5;
+							color: #666;
+							border: 1px solid #ddd;
+							padding: 8px;
+							cursor: pointer;
+							font-size: 13px;
+							border-radius: 4px;
+							transition: background 0.2s;
+						"
+					>
+						Выйти из системы
+					</button>
+				</div>
+			</template>
+		</div>
+	</div>
+
+	<!-- Placeholder block -->
+	<div
+		style="
+			background: #fafafa;
+			padding: 10px;
+			border-radius: 3px;
+			margin-top: 5px;
+		"
+	>
+		<p style="margin: 0; font-size: 13px; color: #666">Заготовка под контент</p>
+	</div>
 </aside>

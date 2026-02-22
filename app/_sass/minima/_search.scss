@@ -8,9 +8,13 @@
 }
 
 .bullrun-text {
-	color: rgba(40, 84, 115, 0.9);
-	font-weight: bold;
-	font-size: 1.2em;
+	background: linear-gradient(135deg, #285473 0%, #4a9dec 100%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	font-weight: 800;
+	font-size: 1.5em;
 	text-transform: uppercase;
-	letter-spacing: 2px;
+	letter-spacing: 3px;
+	filter: drop-shadow(0 2px 4px rgba(40, 84, 115, 0.2));
 }

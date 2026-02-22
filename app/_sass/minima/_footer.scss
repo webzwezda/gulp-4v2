@@ -1,26 +1,47 @@
 @use '../mixin/font';
 @use '../mixin/media-scrin';
+
 .site__footer--wrap {
 	background-color: #263554;
+	padding: 20px;
 }
-@include media-scrin.for-tablet-portrait-up {
-	// 600px
 
-	// 600px
+.footer-content {
+	max-width: 1200px;
+	margin: 0 auto;
 }
+
+.footer-links {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	margin-left: 5px;
+
+	li {
+		margin: 5px 0;
+
+		a {
+			color: #fff;
+			text-decoration: none;
+			font-size: 14px;
+			opacity: 0.8;
+			transition: opacity 0.2s;
+
+			&:hover {
+				opacity: 1;
+			}
+		}
+	}
+}
+
 @include media-scrin.for-tablet-landscape-up {
 }
 
 @include media-scrin.for-desktop-up {
-	// 1200px
 	html {
 		font-size: 17px;
 	}
-
-	// 1200px
 }
-@include media-scrin.for-big-desktop-up {
-	// 1800
 
-	// 1800
+@include media-scrin.for-big-desktop-up {
 }
