@@ -65,6 +65,8 @@ body {
 .sideMenu--wrap {
 	overflow-y: scroll;
 	max-height: 100vh;
+	min-height: 100vh;
+	background-color: #ff0000;
 }
 /* SIDEBAR HIDDEN STATE */
 .sidebar[aria-hidden='true'] {
