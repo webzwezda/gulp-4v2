@@ -1,0 +1,45 @@
+@use '../mixin/font';
+@use '../mixin/media-scrin';
+
+$marginLR: 5px;
+
+.paginateArticle {
+	background-color: #fff;
+	padding: 2px 5px 5px 10px;
+	border-radius: 3px;
+
+	margin-bottom: 5px;
+
+	a {
+		text-decoration: none;
+
+		&:hover {
+			text-decoration: underline;
+			text-decoration-color: #285473;
+		}
+	}
+	h2 {
+		margin: 0;
+		color: #285473;
+		font-size: 1em;
+	}
+}
+
+@include media-scrin.for-tablet-portrait-up {
+	// 600px
+
+	// 600px
+}
+@include media-scrin.for-tablet-landscape-up {
+	// 900px
+}
+@include media-scrin.for-desktop-up {
+	// 1200px
+
+	// 1200px
+}
+@include media-scrin.for-big-desktop-up {
+	// 1800
+
+	// 1800
+}

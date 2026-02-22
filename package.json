@@ -1,0 +1,22 @@
+{
+	"name": "scss",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"browser-sync": "^3.0.3",
+		"gulp": "^5.0.0",
+		"gulp-concat": "^2.6.1",
+		"gulp-file-include": "^2.3.0",
+		"gulp-if": "^3.0.0",
+		"gulp-sass": "^6.0.0",
+		"gulp-sourcemaps": "^3.0.0",
+		"gulp-uglifyjs": "^0.6.2",
+		"sass": "^1.83.4"
+	}
+}

@@ -1,0 +1,47 @@
+@use '../mixin/font';
+@use '../mixin/media-scrin';
+
+$marginLR: 5px;
+
+.headerMenu {
+	list-style-type: none;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 5px;
+	padding: 8px;
+	padding-left: 0;
+	padding-right: 0;
+	padding-top: 0;
+	padding-bottom: 0;
+	margin: 0;
+	margin-left: 5px;
+	margin-right: 5px;
+	margin-bottom: 5px;
+
+	li {
+		justify-self: stretch;
+	}
+}
+
+.button-8 {
+	background: #fff;
+	border-radius: 4px;
+	border: none;
+	box-sizing: border-box;
+	color: #333;
+	display: block;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.5;
+	margin: 0;
+	outline: none;
+	padding: 12px 16px;
+	text-align: center;
+	text-decoration: none;
+	user-select: none;
+	-webkit-user-select: none;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	cursor: default;
+}

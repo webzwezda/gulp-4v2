@@ -1,0 +1,157 @@
+@use '../mixin/font';
+@use '../mixin/media-scrin';
+
+$marginLR: 5px;
+
+.site__verticalMenu--wrap {
+	overflow: auto;
+}
+.sideMenu {
+}
+// *,
+// ::after,
+// ::before {
+// 	box-sizing: border-box;
+// }
+.iAm {
+	float: none;
+	text-align: center;
+	margin-bottom: 10px;
+	margin-top: 10px;
+	padding-right: 10px;
+	padding-left: 10px;
+}
+.authorAvatar--wrap {
+	border: 10px solid #39739d;
+	height: 185px;
+	width: 185px;
+	border-radius: 50%;
+	margin: 0 auto;
+	background-color: #39739d;
+}
+.sideMenuAuthorAvatar {
+	float: none;
+	text-align: center;
+	border: 5px solid #2c5777;
+	border-radius: 50%;
+	max-width: 100%;
+	height: auto;
+}
+.iAmInfo {
+	margin-top: 15px;
+	ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+
+		li {
+		}
+	}
+}
+.iAmInfo-span {
+	background-color: #0bceaf;
+	font-size: 14px;
+	line-height: 24px;
+	letter-spacing: 1px;
+	font-weight: bold;
+	padding: 10px 15px;
+	border-top-left-radius: 20px;
+	border-top-right-radius: 20px;
+	border-bottom-right-radius: 20px;
+	border-bottom-left-radius: 0px;
+}
+.myNameInfo {
+	color: #247372;
+	margin: 15px 0 0 0;
+}
+.myNameStatus {
+	margin: 0 0 0 0;
+	color: #333;
+}
+.themeNav,
+.noteNav,
+.subThemeNav {
+	padding: 0 10px;
+	ul {
+		list-style: decimal;
+		padding-left: 35px;
+		margin-bottom: 0;
+
+		li {
+			margin: 5px 0;
+			ul {
+				// padding-left: 20px;
+
+				a {
+					font-weight: normal;
+				}
+			}
+		}
+	}
+	h3 {
+		color: #285473;
+		margin: 20px 0 0 3px;
+	}
+	a {
+		text-decoration: none;
+		color: #285473;
+		font-weight: bold;
+
+		&:hover {
+			text-decoration: underline;
+		}
+	}
+}
+.noteNav {
+	ul {
+		list-style: circle !important;
+
+		a {
+			font-weight: normal;
+		}
+	}
+}
+.subThemeNav {
+	padding: 0 10px 0 50px;
+}
+.iAmInfoContacts {
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+.location {
+	svg {
+		margin-bottom: -2px;
+	}
+}
+.contactTelegram {
+	text-decoration: none;
+	color: #3390ec;
+	svg {
+		margin-bottom: -5px;
+	}
+}
+.contactEmail {
+	text-decoration: none;
+	color: rgba(0, 164, 220, 0.8);
+	svg {
+		margin-bottom: -3px;
+	}
+}
+@include media-scrin.for-tablet-portrait-up {
+	// 600px
+
+	// 600px
+}
+@include media-scrin.for-tablet-landscape-up {
+	// 900px
+}
+@include media-scrin.for-desktop-up {
+	// 1200px
+
+	// 1200px
+}
+@include media-scrin.for-big-desktop-up {
+	// 1800
+
+	// 1800
+}

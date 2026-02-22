@@ -1,0 +1,16 @@
+@use '../mixin/font';
+@use '../mixin/media-scrin';
+
+.bullrun {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+}
+
+.bullrun-text {
+	color: rgba(40, 84, 115, 0.9);
+	font-weight: bold;
+	font-size: 1.2em;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}

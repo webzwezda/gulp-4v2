@@ -1,0 +1,29 @@
+@use '../mixin/font';
+@use '../mixin/media-scrin';
+
+$marginLR: 5px;
+
+
+
+
+
+@include media-scrin.for-tablet-portrait-up {
+	// 600px
+
+	// 600px
+}
+@include media-scrin.for-tablet-landscape-up {
+	// 900px
+
+}
+@include media-scrin.for-desktop-up {
+	// 1200px
+
+
+	// 1200px
+}
+@include media-scrin.for-big-desktop-up {
+	// 1800
+
+	// 1800
+}

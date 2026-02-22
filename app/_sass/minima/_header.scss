@@ -1,0 +1,25 @@
+@use '../mixin/font';
+@use '../mixin/media-scrin';
+
+.site__header--wrap {
+}
+
+.siteSearch {
+	grid-area: siteSearch;
+}
+.butHidenMenu {
+	grid-area: butHidenMenu;
+	background: transparent;
+	border: none;
+}
+.topHeader {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	grid-template-areas: 'siteSearch butHidenMenu';
+	padding-top: 10px;
+	padding-bottom: 5px;
+	margin-left: 5px;
+}
+
+@include media-scrin.for-tablet-landscape-up {
+}

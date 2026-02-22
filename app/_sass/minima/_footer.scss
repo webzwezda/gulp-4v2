@@ -1,0 +1,26 @@
+@use '../mixin/font';
+@use '../mixin/media-scrin';
+.site__footer--wrap {
+	background-color: #263554;
+}
+@include media-scrin.for-tablet-portrait-up {
+	// 600px
+
+	// 600px
+}
+@include media-scrin.for-tablet-landscape-up {
+}
+
+@include media-scrin.for-desktop-up {
+	// 1200px
+	html {
+		font-size: 17px;
+	}
+
+	// 1200px
+}
+@include media-scrin.for-big-desktop-up {
+	// 1800
+
+	// 1800
+}
