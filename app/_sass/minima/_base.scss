@@ -156,7 +156,7 @@ body {
 	}
 	body {
 		display: grid;
-		grid-template-columns: 24% 719px minmax(10%, auto);
+		grid-template-columns: 21% 54% 25%;
 		grid-template-rows: auto auto 2fr 2fr auto;
 
 		grid-template-areas:
@@ -172,7 +172,7 @@ body {
 	// 1800
 	body {
 		display: grid;
-		grid-template-columns: 24% 850px minmax(10%, auto);
+		grid-template-columns: 21% 54% 25%;
 	}
 	// 1800
 }
