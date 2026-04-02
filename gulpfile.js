@@ -23,7 +23,7 @@ gulp.task('html', function (calback) {
 	calback()
 })
 
-gulp.task('browser-sync', function () {
+gulp.task('browser-sync', function (done) {
 	browserSync.init({
 		server: {
 			baseDir: './build',
@@ -32,6 +32,7 @@ gulp.task('browser-sync', function () {
 		notify: false,
 		open: false,
 	})
+	done()
 })
 
 gulp.task('sass', function () {
@@ -69,7 +70,7 @@ gulp.task('assets', function () {
 		.pipe(gulp.dest('./build/assets'))
 })
 
-gulp.task('watch', function () {
+gulp.task('watch', function (done) {
 	gulp
 		.watch(['app/_include/*.*', './app/index.html', './app/post.html'])
 		.on('change', gulp.series('html', browserSync.reload))
@@ -79,16 +80,10 @@ gulp.task('watch', function () {
 	gulp
 		.watch('./app/assets/**/*.*')
 		.on('change', gulp.series('assets', browserSync.reload))
+	done()
 })
 
-gulp.task(
-	'default',
-	gulp.series(
-		function (done) {
-			gulp.series('js', 'html', 'sass', 'assets', 'can__min--js')
-			done()
-		},
+var build = gulp.series('js', 'html', 'sass', 'assets')
+var serve = gulp.parallel('watch', 'browser-sync')
 
-		gulp.parallel('watch', 'browser-sync')
-	)
-)
+gulp.task('default', gulp.series(build, serve))

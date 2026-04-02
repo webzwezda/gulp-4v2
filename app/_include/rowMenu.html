@@ -1,22 +1,54 @@
 <nav class="headerMenu--wrap">
-	<ul class="headerMenu">
-		<li>
-			<span class="button-8">Как заработать в стим</span>
-		</li>
-		<li>
-			<span class="button-8">Услуги</span>
-		</li>
-		<li>
-			<span class="button-8">Магазин</span>
-		</li>
-		<li>
-			<span class="button-8">Блог</span>
-		</li>
-		<li>
-			<span class="button-8">О нас</span>
-		</li>
-		<li>
-			<span class="button-8">Контакты</span>
-		</li>
-	</ul>
+	<div class="mobileTopBar">
+		<div class="mobileBrand" aria-label="BULLRUN.RU">
+			<svg
+				class="mobileBrandLogo"
+				viewBox="0 0 220 36"
+				role="img"
+				aria-hidden="true"
+			>
+				<defs>
+					<linearGradient id="bullrunGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+						<stop offset="0%" stop-color="#285473" />
+						<stop offset="100%" stop-color="#4a9dec" />
+					</linearGradient>
+				</defs>
+				<path
+					d="M10 26L22 14L30 20L44 8"
+					fill="none"
+					stroke="url(#bullrunGradient)"
+					stroke-width="4"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+				<circle cx="44" cy="8" r="3" fill="#4a9dec" />
+				<text
+					x="58"
+					y="24"
+					fill="#285473"
+					font-size="18"
+					font-weight="800"
+					letter-spacing="2"
+					font-family="Arial, sans-serif"
+				>
+					BULLRUN.RU
+				</text>
+			</svg>
+		</div>
+		<button
+			class="mobileMenuToggle"
+			type="button"
+			aria-label="Открыть левое меню"
+			data-toggle-sidebar="sidebar1"
+		>
+			<svg viewBox="0 0 10 8" width="24" height="24" aria-hidden="true">
+				<path
+					d="M1 1h8M1 4h8M1 7h8"
+					stroke="currentColor"
+					stroke-width="1.5"
+					stroke-linecap="round"
+				/>
+			</svg>
+		</button>
+	</div>
 </nav>
