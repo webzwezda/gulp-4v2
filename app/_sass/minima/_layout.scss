@@ -1,0 +1,75 @@
+@use '../mixin/media-scrin';
+@use 'palette';
+
+$layout-gap: 5px;
+
+body {
+	display: grid;
+	min-height: 100vh;
+	margin: 0;
+	background-color: palette.$color-page-bg;
+	grid-template-columns: 100%;
+	grid-template-rows: auto auto 1fr auto auto;
+	grid-template-areas:
+		'rowMenu'
+		'verticalMenu'
+		'main'
+		'aside'
+		'footer';
+}
+
+.site__verticalMenu--wrap {
+	grid-area: verticalMenu;
+}
+
+.headerMenu--wrap {
+	grid-area: rowMenu;
+}
+
+.siteMain--wrap {
+	grid-area: main;
+	margin: 0 $layout-gap;
+	background-color: palette.$color-surface;
+}
+
+.rightSite__aside--wrap {
+	grid-area: aside;
+}
+
+.site__footer--wrap {
+	grid-area: footer;
+}
+
+@include media-scrin.for-tablet-landscape-up {
+	body {
+		grid-template-columns: 24% 40% 18% 18%;
+		grid-template-rows: auto 2fr 2fr auto;
+		grid-template-areas:
+			'verticalMenu rowMenu rowMenu rowMenu'
+			'verticalMenu main main aside'
+			'verticalMenu main main aside'
+			'verticalMenu footer footer footer';
+	}
+
+	.siteMain--wrap {
+		margin: 0 $layout-gap;
+	}
+}
+
+@include media-scrin.for-desktop-up {
+	body {
+		grid-template-columns: 21% 54% 25%;
+		grid-template-rows: auto 2fr 2fr auto;
+		grid-template-areas:
+			'verticalMenu rowMenu rowMenu'
+			'verticalMenu main aside'
+			'verticalMenu main aside'
+			'verticalMenu footer footer';
+	}
+}
+
+@include media-scrin.for-big-desktop-up {
+	body {
+		grid-template-columns: 21% 54% 25%;
+	}
+}
