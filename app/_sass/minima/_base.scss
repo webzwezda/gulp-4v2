@@ -1,5 +1,6 @@
 @use '../mixin/font';
 @use '../mixin/media-scrin';
+@use 'palette';
 $marginLR: 5px;
 html {
 	font-size: 15px;
@@ -9,11 +10,10 @@ html {
 body {
 	display: grid;
 	min-height: 100vh;
-	background-color: #eef3fb;
+	background-color: palette.$color-page-bg;
 	margin: 0;
 	grid-template-columns: 100%;
 	grid-template-rows: auto auto 1fr auto auto;
-
 	grid-template-areas:
 		'rowMenu'
 		'verticalMenu'
@@ -38,7 +38,7 @@ body {
 }
 // Grid Template End
 .sidebar {
-	background-color: #fff;
+	background-color: palette.$color-surface;
 	min-height: 100vh;
 	max-width: 300px;
 	position: fixed;
@@ -52,9 +52,6 @@ body {
 }
 .sideMenu--wrap::-webkit-scrollbar {
 	display: none; // Safari and Chrome
-}
-
-.sideMenu {
 }
 
 .sideMenu--wrap {
@@ -81,7 +78,7 @@ body {
 	left: 0;
 	width: 100vw;
 	height: 100vh;
-	background: rgba(0, 0, 0, 0.5);
+	background: palette.$color-overlay;
 	z-index: 900;
 	transition: opacity 200ms;
 }
@@ -95,24 +92,12 @@ body {
 }
 
 .siteMain--wrap {
-	// margin-left: 5px;
 	margin: 0 $marginLR;
 }
 
-///////             Main Start
-.siteMain {
-	&__bgc {
-		background-color: transparent !important;
-	}
-}
-
 .siteMain--wrap {
-	background-color: #fff;
+	background-color: palette.$color-surface;
 }
-.mainContent--wrap {
-}
-
-///                 Main END
 
 @include media-scrin.for-tablet-portrait-up {
 	// 600px
@@ -141,7 +126,6 @@ body {
 		display: grid;
 		grid-template-columns: 24% 40% 18% 18%;
 		grid-template-rows: auto 2fr 2fr auto;
-
 		grid-template-areas:
 			'verticalMenu rowMenu rowMenu rowMenu'
 			'verticalMenu main main aside'
@@ -150,14 +134,8 @@ body {
 	}
 
 	.siteMain--wrap {
-		// margin-left: 5px;
 		margin: 0 5px;
 	}
-	.rightSite__aside--wrap {
-		// background-color: red;
-	}
-	// Grid Template End
-	// 900px
 }
 @include media-scrin.for-desktop-up {
 	// 1200px
@@ -168,14 +146,12 @@ body {
 		display: grid;
 		grid-template-columns: 21% 54% 25%;
 		grid-template-rows: auto 2fr 2fr auto;
-
 		grid-template-areas:
 			'verticalMenu rowMenu rowMenu'
 			'verticalMenu main aside'
 			'verticalMenu main aside'
 			'verticalMenu footer footer';
 	}
-	// 1200px
 }
 @include media-scrin.for-big-desktop-up {
 	// 1800
@@ -183,5 +159,4 @@ body {
 		display: grid;
 		grid-template-columns: 21% 54% 25%;
 	}
-	// 1800
 }

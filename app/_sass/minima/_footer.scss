@@ -1,8 +1,7 @@
-@use '../mixin/font';
-@use '../mixin/media-scrin';
+@use 'palette';
 
 .site__footer--wrap {
-	background-color: #263554;
+	background-color: palette.$color-footer-bg;
 	padding: 20px 5px;
 	margin: 5px 5px 0;
 }
@@ -22,7 +21,7 @@
 		margin: 5px 0;
 
 		a {
-			color: #fff;
+			color: palette.$color-surface;
 			text-decoration: none;
 			font-size: 14px;
 			opacity: 0.8;
@@ -33,16 +32,4 @@
 			}
 		}
 	}
-}
-
-@include media-scrin.for-tablet-landscape-up {
-}
-
-@include media-scrin.for-desktop-up {
-	html {
-		font-size: 17px;
-	}
-}
-
-@include media-scrin.for-big-desktop-up {
 }

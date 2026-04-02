@@ -1,11 +1,12 @@
 @use '../mixin/media-scrin';
+@use 'palette';
 
 .rightSite__aside--wrap {
 	margin: 5px;
 }
 
 .asideCard {
-	background: #fafafa;
+	background: palette.$color-surface-muted;
 	padding: 10px;
 	border-radius: 3px;
 }
@@ -22,20 +23,20 @@
 	margin: 0 0 8px;
 	font-size: 15px;
 	font-weight: 700;
-	color: #285473;
+	color: palette.$color-primary;
 }
 
 .asideAuth__text {
 	margin: 0 0 12px;
 	font-size: 13px;
 	line-height: 1.5;
-	color: #666;
+	color: palette.$color-text-muted;
 }
 
 .asideGoogleButton {
 	width: 100%;
-	background: #4285f4;
-	color: #fff;
+	background: palette.$color-cta;
+	color: palette.$color-surface;
 	border: none;
 	padding: 10px;
 	cursor: pointer;
@@ -55,7 +56,7 @@
 .asidePlaceholderText {
 	margin: 0;
 	font-size: 13px;
-	color: #666;
+	color: palette.$color-text-muted;
 }
 
 @include media-scrin.for-tablet-landscape-up {

@@ -1,7 +1,5 @@
-@use '../mixin/font';
 @use '../mixin/media-scrin';
-
-$marginLR: 5px;
+@use 'palette';
 
 .headerMenu--wrap {
 	margin-left: 5px;
@@ -35,7 +33,7 @@ $marginLR: 5px;
 	padding: 8px;
 	background: transparent;
 	border: none;
-	color: #285473;
+	color: palette.$color-primary;
 	line-height: 1;
 	flex-shrink: 0;
 }

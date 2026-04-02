@@ -1,0 +1,31 @@
+$color-page-bg: #eef3fb;
+$color-surface: #ffffff;
+$color-surface-muted: #fafafa;
+
+$color-primary: #285473;
+$color-primary-accent: #4a9dec;
+$color-theme: #273149;
+$color-footer-bg: #263554;
+$color-cta: #4285f4;
+$color-link: #43a047;
+$color-highlight: #fae042;
+
+$color-text: #414141;
+$color-text-muted: #666666;
+
+$color-overlay: rgba(0, 0, 0, 0.5);
+
+:root {
+	--color-page-bg: #{$color-page-bg};
+	--color-surface: #{$color-surface};
+	--color-surface-muted: #{$color-surface-muted};
+	--color-primary: #{$color-primary};
+	--color-primary-accent: #{$color-primary-accent};
+	--color-theme: #{$color-theme};
+	--color-footer-bg: #{$color-footer-bg};
+	--color-cta: #{$color-cta};
+	--color-link: #{$color-link};
+	--color-highlight: #{$color-highlight};
+	--color-text: #{$color-text};
+	--color-text-muted: #{$color-text-muted};
+}
