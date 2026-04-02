@@ -8,6 +8,7 @@ var gulp = require('gulp'),
 
 var isDevelopment =
 	!process.env.NODE_ENV || process.env.NODE_ENV == 'development'
+var entrySources = ['./app/*.html']
 
 gulp.task('clean', function (callback) {
 	fs.rmSync('./build', { recursive: true, force: true })
@@ -16,7 +17,7 @@ gulp.task('clean', function (callback) {
 
 gulp.task('html', function () {
 	return gulp
-		.src(['./app/index.html', './app/post.html', './app/search.json'])
+		.src(entrySources)
 		.pipe(
 			fileinclude({
 				prefix: '@@',
@@ -56,7 +57,7 @@ gulp.task('assets', function () {
 
 gulp.task('watch', function (done) {
 	gulp
-		.watch(['app/_include/*.*', './app/index.html', './app/post.html', './app/search.json'])
+		.watch(['app/_include/*.*', './app/*.html'])
 		.on('change', gulp.series('html', browserSync.reload))
 	gulp
 		.watch('app/_sass/**/*.scss')
