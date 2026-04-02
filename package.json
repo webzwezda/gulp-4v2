@@ -1,10 +1,13 @@
 {
 	"name": "scss",
 	"version": "1.0.0",
-	"description": "",
+	"description": "Static Gulp template for admin-v3 preparation",
 	"main": "index.js",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"clean": "gulp clean",
+		"build": "NODE_ENV=production gulp build",
+		"dev": "gulp",
+		"start": "gulp"
 	},
 	"author": "",
 	"license": "ISC",

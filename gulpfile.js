@@ -1,17 +1,21 @@
+var fs = require('fs')
 var gulp = require('gulp'),
 	gulpif = require('gulp-if'),
 	sass = require('gulp-sass')(require('sass')),
 	sourcemaps = require('gulp-sourcemaps')
 ;(browserSync = require('browser-sync')),
-	(fileinclude = require('gulp-file-include')),
-	(concat = require('gulp-concat')),
-	(uglify = require('gulp-uglifyjs'))
+	(fileinclude = require('gulp-file-include'))
 
 var isDevelopment =
 	!process.env.NODE_ENV || process.env.NODE_ENV == 'development'
 
-gulp.task('html', function (calback) {
-	gulp
+gulp.task('clean', function (callback) {
+	fs.rmSync('./build', { recursive: true, force: true })
+	callback()
+})
+
+gulp.task('html', function () {
+	return gulp
 		.src(['./app/index.html', './app/post.html', './app/search.json'])
 		.pipe(
 			fileinclude({
@@ -20,7 +24,6 @@ gulp.task('html', function (calback) {
 			})
 		)
 		.pipe(gulp.dest('./build'))
-	calback()
 })
 
 gulp.task('browser-sync', function (done) {
@@ -45,25 +48,6 @@ gulp.task('sass', function () {
 		.pipe(browserSync.reload({ stream: true }))
 })
 
-gulp.task('can__min--js', function () {
-	return gulp
-		.src(['!./app/assets/js/donate.js', './app/assets/**/*.js'])
-		.pipe(concat('libs-min.js'))
-		.pipe(uglify())
-		.pipe(gulp.dest('./build/assets/js'))
-		.pipe(browserSync.reload({ stream: true }))
-})
-
-gulp.task('js', function () {
-	return gulp.src('./app/assets/js/*.js').pipe(gulp.dest('./build/assets/js'))
-})
-
-// gulp.task('assets', function () {
-// 	return gulp
-// 		.src(['!./app/assets/**/*.js', './app/assets/**'])
-// 		.pipe(gulp.dest('./build/assets'))
-// })
-
 gulp.task('assets', function () {
 	return gulp
 		.src('./app/assets/**/*.*', { encoding: false })
@@ -72,7 +56,7 @@ gulp.task('assets', function () {
 
 gulp.task('watch', function (done) {
 	gulp
-		.watch(['app/_include/*.*', './app/index.html', './app/post.html'])
+		.watch(['app/_include/*.*', './app/index.html', './app/post.html', './app/search.json'])
 		.on('change', gulp.series('html', browserSync.reload))
 	gulp
 		.watch('app/_sass/**/*.scss')
@@ -83,7 +67,8 @@ gulp.task('watch', function (done) {
 	done()
 })
 
-var build = gulp.series('js', 'html', 'sass', 'assets')
+var build = gulp.series('clean', gulp.parallel('html', 'sass', 'assets'))
 var serve = gulp.parallel('watch', 'browser-sync')
 
+gulp.task('build', build)
 gulp.task('default', gulp.series(build, serve))
