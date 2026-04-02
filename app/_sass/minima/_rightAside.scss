@@ -132,6 +132,60 @@
 		}
 	}
 }
+
+.asideCard {
+	background: #fafafa;
+	padding: 10px;
+	border-radius: 3px;
+}
+
+.asideCard--placeholder {
+	margin-top: 5px;
+}
+
+.asideAuth__guest {
+	text-align: center;
+}
+
+.asideSectionTitle {
+	margin: 0 0 8px;
+	font-size: 15px;
+	font-weight: 700;
+	color: #285473;
+}
+
+.asideAuth__text {
+	margin: 0 0 12px;
+	font-size: 13px;
+	line-height: 1.5;
+	color: #666;
+}
+
+.asideGoogleButton {
+	width: 100%;
+	background: #4285f4;
+	color: #fff;
+	border: none;
+	padding: 10px;
+	cursor: pointer;
+	font-size: 13px;
+	border-radius: 3px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+}
+
+.asideGoogleButton__icon {
+	width: 18px;
+	height: 18px;
+}
+
+.asidePlaceholderText {
+	margin: 0;
+	font-size: 13px;
+	color: #666;
+}
 @include media-scrin.for-tablet-portrait-up {
 	// 600px
 
